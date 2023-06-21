@@ -1,3 +1,6 @@
+
+<img width="1440" alt="image" src="https://github.com/milanrolie/Sveltolio/assets/112857190/7855ccc0-4f11-4bb1-8087-f0997d1cf0ac">
+
 # Analyseren
 
 ## Opdracht
@@ -130,5 +133,8 @@ gsap.to(".hello", {
     duration: 1
 });
 ```
+<img width="1440" alt="image" src="https://github.com/milanrolie/Sveltolio/assets/112857190/6c67adf9-efcf-4ec4-8fb0-5302ac7e8928">
+
+
 GSAP importeren was even anders dan ik gewend was. Doordat ik de documentatie goed heb gelezen is het gelukt om GSAP te gebruiken binnen dit project in Svelte.
 
