@@ -30,6 +30,13 @@ Ik heb verschillende website bekeken op Awwwards waar ik mijn inspiratie wilde u
 
 Het bouwen van deze website was een leuke uitdaging voor mij, ik heb er veel van kunnen leren. Door veel online informatie te zoeken heb ik mijzelf geleerd hoe ik een website kan bouwen in SVelte.
 
+Hieronder een aantal bronnen waar ik mijn kennis vandaan heb gehaald.
+
+https://svelte.dev/tutorial/basics
+https://svelte.dev/docs
+https://www.youtube.com/watch?v=rv3Yq-B8qp4
+https://www.youtube.com/watch?v=0FCbd1XVYWo
+
 ## Svelte main page
 
 ```
