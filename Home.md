@@ -32,10 +32,10 @@ Het bouwen van deze website was een leuke uitdaging voor mij, ik heb er veel van
 
 Hieronder een aantal bronnen waar ik mijn kennis vandaan heb gehaald.
 
-https://svelte.dev/tutorial/basics
-https://svelte.dev/docs
-https://www.youtube.com/watch?v=rv3Yq-B8qp4
-https://www.youtube.com/watch?v=0FCbd1XVYWo
+* https://svelte.dev/tutorial/basics
+* https://svelte.dev/docs
+* https://www.youtube.com/watch?v=rv3Yq-B8qp4
+* https://www.youtube.com/watch?v=0FCbd1XVYWo
 
 ## Svelte main page
 
