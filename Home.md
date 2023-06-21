@@ -25,6 +25,8 @@ Ik heb verschillende website bekeken op Awwwards waar ik mijn inspiratie wilde u
 
 # Bouwen
 
+Het bouwen van deze website was een leuke uitdaging voor mij, ik heb er veel van kunnen leren. Door veel online informatie te zoeken heb ik mijzelf geleerd hoe ik een website kan bouwen in SVelte.
+
 ## Svelte main page
 
 ```
@@ -105,7 +107,6 @@ De code hierboven zet de verschillende componenten bij elkaar zodat de website c
 ```
 
 Hier is te zien dat ik de globale style van de website neerzet, dit wordt toegepast in alle componenten. 
-
 
 ## Greensock
 De functie die wij hebben toegevoegd maakt gebruik van animaties. Deze heb ik gerealiseerd met de GSAP Library. Hiermee heb ik soepele animaties gebruikt die aangeroepen kunnen worden door een functie in JS. Ik heb het op deze manier gedaan zodat de animaties makkelijk gelinkt kunnen worden aan de nieuwe live data die binnenkomt in het dashboard. 
